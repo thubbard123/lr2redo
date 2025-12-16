@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LingoProject TargetLanguage="ar" xml:lang="ar" SourceLanguage="en" FileFormatVersion="6" CreatedInVersion="11" SourceControlBound="false">
+    <ProjectFile Source="Target/Topic.htm" Target="Target/Topic.htm" />
+</LingoProject>
